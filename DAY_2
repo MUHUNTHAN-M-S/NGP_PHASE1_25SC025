@@ -1,0 +1,63 @@
+1.BY USING ESCAPE SEQUENCE
+class Main{
+     public static void main (String[] args){
+         System.out.println("NGP\"CS\"batch");
+     }
+ }
+
+2.UNIT DIGIT
+ import java.util.*;
+ class Main{
+     public static void main(String[] args){
+         Scanner sc=new Scanner(System.in);
+         int a=sc.nextInt();
+         System.out.println(a%10);
+     }
+ }
+
+3.GET FLOAT INUT VALUE FROM USER AND PRINT IT AND
+import java.util.*;
+ class Main{
+     public static void main(String[] args){
+         Scanner sc=new Scanner(System.in);
+         float f=sc.nextFloat();
+         System.out.printf("%.7f",f);
+     }
+ }
+
+4.FLOAT USING FORMAT SPECIFIER
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        float a=sc.nextFloat();
+        System.out.printf("%.2f", a);
+        sc.close();
+    }
+}
+
+5.GET CHARACTER INPUT FROM USER AND PRINT IT
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        char ch=sc.next().charAt(0);
+        System.out.println(ch);
+    }
+}
+
+6.CHECK GIVEN NUMBER IS EQUAL TO ZERO
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int a=sc.nextInt();
+        if(a==0){
+        System.out.println("Equal");
+        }
+        else{
+            System.out.println("Not Equal");
+        }
+        sc.close();
+    }
+}
