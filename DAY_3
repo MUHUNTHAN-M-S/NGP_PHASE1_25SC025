@@ -196,3 +196,22 @@ class Main{
         System.out.print(ans);
     }
 }
+
+11.OCCURENCE OF A NUMBER
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner (System.in);
+        int a=sc.nextInt();
+        int b=sc.nextInt();
+        int ans=0;
+        while(a!=0){
+            int d=a%10;
+            if(d==b){
+                ans++;
+            }
+            a/=10;
+        }
+        System.out.print(ans);
+    }
+}
