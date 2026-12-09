@@ -144,3 +144,55 @@ class Main{
         }
     }
 }
+
+
+8. COUNTING NUMBER OF DIGITS
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int count=0;
+       
+        while (n != 0){
+            count++;
+            n /= 10;
+        }
+        System.out.print(count);
+    }
+}
+
+
+9. SUM OF DIGITS
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int sum=0;
+       
+        while (n != 0){
+            sum += n%10;
+            n /= 10;
+        }
+        System.out.print(sum);
+    }
+}
+
+
+10. REVERSING A NUMBER
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int ans=0;
+       
+        while (n != 0){
+            int d = n%10;
+            ans = ans*10 + d;
+            n /= 10;
+        }
+        System.out.print(ans);
+    }
+}
