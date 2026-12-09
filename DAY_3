@@ -83,3 +83,64 @@ class Main{
       
     }
 }
+
+
+4.FOR LOOP
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int a =sc.nextInt();
+        int b=sc.nextInt();
+        for (int i=a;i<=b;i++){
+            System.out.print(i+" ");
+        }
+    }
+}
+
+
+5.FACTOR USING FOR LOOP
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int a =sc.nextInt();
+        for (int i=1;i<=a;i++){
+            if(a%i==0){
+                System.out.print(i+" ");
+            }
+        }
+    }
+}
+
+
+6.FACTORIAL
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int a =sc.nextInt();
+        int fact=1;
+        for (int i=1;i<=a;i++){
+            fact*=i;
+            
+        }
+        System.out.print(fact+"");
+    }
+}    
+
+
+7.MULTIPLICATION TABLE
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int a =sc.nextInt();
+        int b =sc.nextInt();
+        for (int i=1;i<=a;i++){
+            System.out.printf("%d*%d=%d",i,b,i*b);
+            System.out.println();
+
+        }
+    }
+}
