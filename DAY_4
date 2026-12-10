@@ -115,3 +115,245 @@ class Main{
         }
     }
 }
+
+
+6.BASE 5 PATTERN                                               
+import java.util.*;                                                  
+class Main{                                                
+    public static void main(String[] args){
+        Scanner sc=new Scanner (System.in);
+        int a=sc.nextInt();
+        int row, col;
+        for(row=0;row<a;row++,System.out.println()){
+            for(col=0;col<a-row-1;col++)
+                System.out.print(" ");
+            for(col=0;col<a;col++)
+                System.out.print("*");
+        
+        }
+    }
+}    
+
+OUTPUT:
+     *****
+    *****
+   *****
+  *****
+ *****
+
+7.BASE 6 PATTERN
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner (System.in);
+        int a=sc.nextInt();
+        int row, col;
+        for(row=0;row<a;row++,System.out.println()){
+            for(col=0;col<=row-1;col++)
+                System.out.print(" ");
+            for(col=0;col<a;col++)
+                System.out.print("*");
+        
+        }
+    }
+}
+
+OUTPUT:
+*****
+ *****
+  *****
+   *****
+    *****
+
+8.BASE 7 PATTERN
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner (System.in);
+        int a=sc.nextInt();
+        int row, col;
+        for(row=0;row<a;row++,System.out.println()){
+            for(col=0;col<a-row;col++)
+                System.out.print("*");
+            for(col=0;col<=row-1;col++)
+                System.out.print(" ");
+            for(col=0;col<a-row;col++)
+                System.out.print("*");
+            
+        }
+    }
+}
+
+OUTPUT:
+**********
+**** ****
+***  ***
+**   **
+*    *
+
+9.BASE 8 PATTERN
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner (System.in);
+        int a=sc.nextInt();
+        int row, col;
+        for(row=0;row<a;row++,System.out.println()){
+            for(col=0;col<=row;col++)
+                System.out.print("*");
+            for(col=0;col<a-row-1;col++)
+                System.out.print(" ");
+            for(col=0;col<=row;col++)
+                System.out.print("*");
+            
+        }
+    }
+}
+
+OUTPTUT:
+*    *
+**   **
+***  ***
+**** ****
+**********
+
+
+10. ARROWHEAD PATTERN
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner (System.in);
+        int a=sc.nextInt();
+        int row, col;
+        for(row=0;row<a-1;row++,System.out.println()){
+            for(col=0;col<=row;col++)
+                System.out.print("*");
+        }
+        for(row=0;row<a;row++,System.out.println()){
+            for(col=0;col<a-row;col++)
+                System.out.print("*");
+        }
+    }
+}
+
+OUTPUT:
+*
+**
+***
+****
+*****
+****
+***
+**
+*
+
+11.V BASE PATTERN
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner (System.in);
+        int a=sc.nextInt();
+        int row, col;
+        for(row=0;row<a;row++,System.out.println()){
+        for(col=0;col<=row;col++)
+                System.out.print("*");
+        for(col=0;col<a-row-1;col++)
+                System.out.print(" ");
+        for(col=0;col<a-row-1;col++)
+                System.out.print(" ");
+        for(col=0;col<=row;col++)
+                System.out.print("*");
+        }
+    }
+}
+
+OUTPUT:
+*        *
+**      **
+***    ***
+****  ****
+**********
+
+
+12.BUTTERFLY PATTERN
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner (System.in);
+        int a=sc.nextInt();
+        int row, col;
+        for(row=0;row<a-1;row++,System.out.println()){
+        for(col=0;col<=row;col++)
+                System.out.print("*");
+        for(col=0;col<a-row-1;col++)
+                System.out.print(" ");
+        for(col=0;col<a-row-1;col++)
+                System.out.print(" ");
+        for(col=0;col<=row;col++)
+                System.out.print("*");
+        }
+        for(row=0;row<a;row++,System.out.println()){
+        for(col=0;col<a-row;col++)
+                System.out.print("*");
+        for(col=0;col<=row-1;col++)
+                System.out.print(" ");
+        for(col=0;col<=row-1;col++)
+                System.out.print(" ");
+        for(col=0;col<a-row;col++)
+                System.out.print("*");
+        }
+    }
+}
+
+OUTPUT:
+*        *
+**      **
+***    ***
+****  ****
+**********
+****  ****
+***    ***
+**      **
+*        *
+
+
+13.HOLLOW DIAMOND DIAGRAM
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner (System.in);
+        int a=sc.nextInt();
+        int row, col;
+        for(row=0;row<a-1;row++,System.out.println()){
+        for(col=0;col<a-row;col++)
+                System.out.print("*");
+        for(col=0;col<=row-1;col++)
+                System.out.print(" ");
+        for(col=0;col<=row-1;col++)
+                System.out.print(" ");
+        for(col=0;col<a-row;col++)
+                System.out.print("*");
+        }
+        for(row=0;row<a;row++,System.out.println()){
+        for(col=0;col<=row;col++)
+                System.out.print("*");
+        for(col=0;col<a-row-1;col++)
+                System.out.print(" ");
+        for(col=0;col<a-row-1;col++)
+                System.out.print(" ");
+        for(col=0;col<=row;col++)
+                System.out.print("*");
+        }
+    }
+}
+
+OUTPUT:
+**********
+****  ****
+***    ***
+**      **
+*        *
+**      **
+***    ***
+****  ****
+**********
