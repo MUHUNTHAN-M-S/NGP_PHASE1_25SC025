@@ -1,1 +1,36 @@
-  
+1.COUNTING DIGITS OF PRIME NUMBERS
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner (System.in);
+        int a=sc.nextInt();
+        int count=0;
+        while(a!=0){
+            int d=a%10;
+            if(d==2||d==3||d==5||d==7){
+                count++;
+            }
+            a/=10;
+        }
+        System.out.print(count);
+    }
+}
+
+
+2.CHECK IF PRIME NUMBER
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner (System.in);
+        int a=sc.nextInt();
+        int count=0;
+        while(a!=0){
+            int d=a%10;
+            if(d==2||d==3||d==5||d==7){
+                count++;
+            }
+            a/=10;
+        }
+        System.out.print(count);
+    }
+}33333333333333333333333336663
