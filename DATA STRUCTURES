@@ -43,3 +43,9 @@ Advantages of Array :
 
 Syntax: 
 datatype arrayname[]=new datatype[];
+
+Why index value starts from 0?
+
+We have to place the first element in base address, if we started from 1 we can't allocate the pllace for final element.
+Formaula:
+    Base address + (index value * sixe of datatype)
