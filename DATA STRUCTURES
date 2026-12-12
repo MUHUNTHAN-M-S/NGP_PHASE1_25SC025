@@ -41,6 +41,9 @@ Advantages of Array :
 3. Easy access using index values.  
 4. Reduces the number of variables.  
 
+disadvantages:
+we cant change size of array in reutime
+
 Syntax: 
 datatype arrayname[]=new datatype[];
 
