@@ -33,3 +33,44 @@ class Solution {
 
 
 3.(LEET CODE 1480)RUNNING SUM OF 1D ARRAY
+class Solution {
+    public int[] runningSum(int[] nums) {
+        for(int i=1;i<nums.length;i++)
+        nums[i]=nums[i-1]+nums[i];
+        return nums;
+    }
+}
+
+
+4.(LEET CODE 121)BUY AND SELL STOCKS
+class Solution {
+    public int maxProfit(int[] prices) {
+        int cp=Integer.MAX_VALUE;
+        int mp =0,p;
+        for(int i:prices){
+            if(i<cp)cp=i;
+            else{
+                p=i-cp;
+                if(mp<p)mp=p;
+            }
+        }
+        return mp;
+    }
+}
+
+
+5.(LEET CODE 26) REMOVE DUPLICATES FROM SORTED ARRAY
+class Solution {
+    public int removeDuplicates(int[] nums) {
+        int j=1,i;
+        for(i=1;i<nums.length;i++){
+            if(nums[i]>nums[i-1]){
+                nums[j]=nums[i];
+                j++;
+            }
+        }
+        return j;
+    }
+}
+
+
