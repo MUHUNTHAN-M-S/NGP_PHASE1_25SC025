@@ -1,0 +1,35 @@
+1.(LEET CODE 268)FINDING THE MISSING ELEMENT
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        
+        Scanner sc = new Scanner (System.in);
+        int n = sc.nextInt();
+        int arr[] = new int [n];
+        int s=(n*(n+1))/2;
+        for (int i =0;i<n-1 ;i++ ) arr[i] = sc.nextInt();
+        int sum=0;
+        for(int i:arr)sum+=i;
+        System.out.print("missing number: "+(s-sum));
+        
+    }
+}
+
+OUTPUT:
+5
+1 3 4 5 
+missing number: 2
+
+
+2.(LEET CODE 136)SINGLE NUMBER
+class Solution {
+    public int singleNumber(int[] nums) {
+        int n=nums.length;
+        int ans=0;
+        for(int i:nums)ans=ans^i;
+        return ans;
+    }
+}
+
+
+3.(LEET CODE 1480)RUNNING SUM OF 1D ARRAY
