@@ -2,7 +2,7 @@
 import java.util.*;
 class Main {
 	public static void main(String[] args) {
-		Scanner sc=new Scanner (System.in);
+		Scanner sc=new Scanner (System.in); 
 		int a=sc.nextInt();
 		int row, col ;
 		for(row=0; row<a; row++,System.out.println()) {
