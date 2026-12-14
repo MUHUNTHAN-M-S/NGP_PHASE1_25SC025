@@ -258,7 +258,46 @@ APPLE HI
 HI
 
 
-14.
+14.DELETING SUBSTRING
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    String s= sc.nextLine();
+	    int st=sc.nextInt();
+	    int e=sc.nextInt();
+	    StringBuilder obj1=new StringBuilder(s);
+	    obj1.delete(st,e);
+	    System.out.print(obj1);
+	}
+}
+
+OUTPUT:
+SJSGF
+2
+3
+WYDG
+
+
+15.DELETING SPECIFIC CHARACTERS
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    String s= sc.nextLine();
+	    int st=sc.nextInt();
+	    StringBuilder obj1=new StringBuilder(s);
+	    obj1.deleteCharAt(st);
+	    System.out.print(obj1);
+	}
+}
+
+OUTPUT:
+SGJDV
+1
+SJDV
 
 
 
