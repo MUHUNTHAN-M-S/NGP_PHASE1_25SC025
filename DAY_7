@@ -14,7 +14,6 @@ hi
 
 
 2. STRING LENGTH WITHOUT INBUILT METHODS
-
 import java.util.*;
 class Main{
     public static void main (String[] args) {
@@ -28,6 +27,7 @@ class Main{
         
     }
 }
+
 
 3. COUTNING NUMBER OF WORDS
 
@@ -47,20 +47,220 @@ class Main{
     }
 }
 
-4. COUNTING VOWELS
 
+4. COUNTING VOWELS
 import java.util.*;
 class Main{
     public static void main (String[] args) {
         Scanner sc = new Scanner(System.in);
         String s1= sc.nextLine();
         
-        int word = 0;
-        for (char ch:s1.trim().toCharArray()){
-            if (ch == ' ') word ++;
+        int v = 0;
+        for (char ch:s1.trim().toLowerCase().toCharArray()){
+            if (ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u') v ++;
         }
         
-        System.out.print(word +1);
+        System.out.print(v);
         
     }
 }
+
+
+5.CHANGE TO LOWERCASE WITHOUT BUILT IN METHIDDS
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s1= sc.nextLine();
+        for (char ch:s1.toCharArray()){
+            ch=(char)(ch+32);
+            System.out.print(ch);
+        }
+    }
+}
+
+OUTPUT:
+A
+a
+
+
+6.CHANGE TO UPPERCASE WITHOUT BUILT IN METHODS
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s1= sc.nextLine();
+        for (char ch:s1.toCharArray()){
+            ch=(char)(ch-32);
+            System.out.print(ch);
+        }
+    }
+}
+
+OUTPUT
+a
+A
+
+
+7.CHANGE FROM ONE CASE TO ANOTHER CASE
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner (System.in);
+        String s = sc.nextLine();
+        for (char ch:s.toCharArray()){
+            
+            if (ch>='A'&& ch<='Z'){
+            ch=(char)(ch+32);
+            System.out.print(ch);}
+            else if (ch>='a'&& ch<='z'){
+            ch=(char)(ch-32);
+            System.out.print(ch);}
+            else
+              System.out.print(ch);
+            
+        }
+    }
+}
+
+OUTPUT:
+ApPlE
+aPpLe
+
+
+8.REVERSE A STRING
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner (System.in);
+        String s = sc.nextLine();
+        String rev="";
+        for (char ch:s.toCharArray()){
+            rev=ch+rev;
+        }
+            System.out.print(rev);
+    }
+}
+
+
+OUTPUT:
+HELLO
+OLLEH
+
+
+9.PRINTING UNIQUE ELEMENTS
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner (System.in);
+        String s = sc.nextLine();
+        int arr[]=new int[256];
+        for (char ch:s.toCharArray()){
+            arr[ch]++;
+        }
+        for(int i=0;i<256;i++){
+            if (arr[i]==1)
+            System.out.print((char)(i));
+        }
+    }
+}
+
+OUTPUT:
+AAG
+G
+
+
+10.PRINT DUPLICATE ELEMENT ONCE
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner (System.in);
+        String s = sc.nextLine();
+        int arr[]=new int[256];
+        for (char ch:s.toCharArray()){
+            arr[ch]++;
+        }
+        for(int i=0;i<256;i++){
+            if (arr[i]>1)
+            System.out.print((char)(i));
+        }
+    }
+}
+
+OUTPUT:
+AAG
+A
+
+
+11.FREQUENCY OF CHARACTERS IN A STRING
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s1= sc.nextLine();
+        int arr[] = new int[256];
+        
+        for (char ch:s1.trim().toCharArray()){
+            arr[ch] ++;
+        }
+        for (int i=0; i<256; i++){
+            if (arr[i] >=1) System.out.print((char)(i) + ": "+ arr[i] + " ");
+        }
+    }
+}
+
+OUTPUT:
+APPLE
+A:1 P:2 L:1 E:1
+
+
+12.PALINDROME IN A STRING
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s= sc.nextLine().toLowerCase();
+        String rev ="";
+        
+        
+        for (char ch:s.trim().toLowerCase().toCharArray()){
+            rev = ch+rev;
+        }
+        if (rev.equals(s)) System.out.print("Palindrome");
+        else System.out.print("Not a Palindrome");
+    }
+}
+
+
+13.BIGGEST WORD IN STRING
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s= sc.nextLine();
+        String l="";
+        String w="";
+        for(char ch:s.toCharArray()){
+            if(ch==' '){
+                if(w.length()>l.length())l=w;
+                w="";
+                continue;
+            }
+            w=w+ch;
+        }
+        if(w.length()>l.length())l=w;
+        System.out.print(l);
+    }
+}
+
+OUTPUT:
+APPLE HI
+HI
+
+
+14.
+
+
+
+
+
