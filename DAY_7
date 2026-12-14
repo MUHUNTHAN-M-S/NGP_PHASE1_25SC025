@@ -11,3 +11,56 @@ class Main{
 OUTPUT:
 hi
 hi
+
+
+2. STRING LENGTH WITHOUT INBUILT METHODS
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s1= sc.nextLine();
+        
+        int len = 0;
+        for (char ch:s1.toCharArray()) len++;
+        
+        System.out.print(len);
+        
+    }
+}
+
+3. COUTNING NUMBER OF WORDS
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s1= sc.nextLine();
+        
+        int word = 0;
+        for (char ch:s1.trim().toCharArray()){
+            if (ch == ' ') word ++;
+        }
+        
+        System.out.print(word +1);
+        
+    }
+}
+
+4. COUNTING VOWELS
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s1= sc.nextLine();
+        
+        int word = 0;
+        for (char ch:s1.trim().toCharArray()){
+            if (ch == ' ') word ++;
+        }
+        
+        System.out.print(word +1);
+        
+    }
+}
