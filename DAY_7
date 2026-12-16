@@ -223,7 +223,7 @@ class Main{
         String rev ="";
         
         
-        for (char ch:s.trim().toLowerCase().toCharArray()){
+        for (char ch:s.trim().toCharArray()){
             rev = ch+rev;
         }
         if (rev.equals(s)) System.out.print("Palindrome");
