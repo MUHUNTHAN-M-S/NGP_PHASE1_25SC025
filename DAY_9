@@ -1,1 +1,122 @@
+1.DEFAULT CONSTRUCTOR
+import java.util.*;
+public class Main
+{
+    int rollno;
+    String name;
+    Main(){
+		System.out.println(rollno+" "+name);
+    }
+	public static void main(String[] args) {
+	    Main obj=new Main();
+	}
+}
 
+OUTPUT:
+0 null
+
+
+2.PARAMETERISED CONSTRUCTOR;import java.util.*;
+public class Main
+{
+    int rollno;
+    String name;
+    Main(int r,String n){
+        this.rollno=r;
+        this.name=n;
+		System.out.println(rollno+" "+name);
+    }
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    int r= sc.nextInt();
+	    String n=sc.nextLine();
+	    Main obj=new Main(r,n);
+	}
+}
+
+OUTPUT:
+25 muhunthan 
+25  muhunthan
+
+
+4.AREA OF RECTANGLE
+import java.util.*;
+public class Main
+{
+    int length;
+    int breadth;
+    Main(int l,int b){
+        this.length = l;
+        this.breadth = b;
+		System.out.println("Area of the rectangle: "+length*breadth);
+    }
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner (System.in);
+	    int l = sc.nextInt();
+	    int b = sc.nextInt();
+	    Main obj = new Main(l,b);
+	}
+}
+
+OUTPUT:
+3 4
+12
+
+
+ 5.SIMPLE INTERSEST
+import java.util.*;
+public class Main
+{
+    int p=0;
+    int r=0;
+    int t=0;
+    public Main(int n,int m,int g){
+        this.p=n;
+        this.r=m;
+        this.t=g;
+    }
+    void display(){
+        System.out.println("Simple Intrest: "+(r*p*t)/100);
+    }
+    public static void main(String[] args){
+        Scanner sc= new Scanner(System.in);
+        int n=sc.nextInt();
+        int m=sc.nextInt();
+        int g=sc.nextInt();
+        Main obj=new Main(n,m,g);
+        obj.display();
+    }
+}
+
+OUTPUT
+500
+1220
+55
+Simple Intrest: 335500
+
+
+6.SQUARE AND CUBE OF NUMBER
+import java.util.*;
+public class Main
+{
+    int p=0;
+    public Main(int n){
+        this.p=n;
+    }
+    void display(){
+        System.out.println("SQUARE: "+(int)Math.pow(p,2)+" CUBE: "+(int)Math.pow(p,3));
+    }
+    public static void main(String[] args){
+        Scanner sc= new Scanner(System.in);
+        int n=sc.nextInt();
+        Main obj=new Main(n);
+        obj.display();
+    }
+}
+
+OUTPUT:
+5
+SQUARE:25 CUBE:125
+
+
+7.
