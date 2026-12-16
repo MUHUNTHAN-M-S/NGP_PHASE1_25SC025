@@ -39,7 +39,7 @@ OUTPUT:
 25  muhunthan
 
 
-4.AREA OF RECTANGLE
+3.AREA OF RECTANGLE
 import java.util.*;
 public class Main
 {
@@ -63,7 +63,7 @@ OUTPUT:
 12
 
 
- 5.SIMPLE INTERSEST
+4.SIMPLE INTERSEST
 import java.util.*;
 public class Main
 {
@@ -95,7 +95,7 @@ OUTPUT
 Simple Intrest: 335500
 
 
-6.SQUARE AND CUBE OF NUMBER
+5.SQUARE AND CUBE OF NUMBER
 import java.util.*;
 public class Main
 {
@@ -119,4 +119,57 @@ OUTPUT:
 SQUARE:25 CUBE:125
 
 
-7.
+6.PERFECT SQUARE?
+import java.util.*;
+public class Main
+{
+    static void ps(){
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int x=0;
+        for(int i=1;i<n/2;i++){
+            if(i*i==n){
+                x=1;
+                System.out.print("perfect square");
+                break;
+            }
+        }
+        if(x!=1)
+        System.out.printf("Not aperfect square");
+    }
+    public static void main(String[] args){
+        ps();    
+    }
+}
+
+OUTPUT:
+5
+not a perfect square
+
+
+7.PERFECT CUBE?
+import java.util.*;
+public class Main
+{
+    static void ps(){
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int x=0;
+        for(int i=1;i<n/3;i++){
+            if(i*i*i==n){
+                x=1;
+                System.out.print("perfect cube");
+                break;
+            }
+        }
+        if(x!=1)
+        System.out.printf("Not a perfect cube");
+    }
+    public static void main(String[] args){
+        ps();    
+    }
+}
+
+OUTPUT:
+9
+not a perfect cube
