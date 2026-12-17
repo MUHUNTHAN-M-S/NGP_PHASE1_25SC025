@@ -1,0 +1,135 @@
+1.SINGLE LEVEL INHERITANCE
+class Grandfather{
+    void gen1(){
+        System.out.println("silver");
+    }
+}
+class Father extends Grandfather{
+    void gen2(){
+        System.out.println("gold");
+    }
+}
+class Main{
+    public static void main(String[] srgs){
+        Father f=new Father();
+        Grandfather g=new Grandfather();
+        g.gen1();
+        f.gen2();
+        f.gen1();
+    }
+}
+
+OUTPUT:
+silver
+gold 
+silver  
+
+
+2.MULTI LEVEL INHERITANCE
+class Grandfather{
+    void gen1(){
+        System.out.println("silver");
+    }
+}
+class Father extends Grandfather{
+    void gen2(){
+        System.out.println("gold");
+    }
+}
+class son extends Father{
+    void gen3(){
+        System.out.print("diamonds");
+    }
+}
+class Main{
+    public static void main(String[] srgs){
+        Father f=new Father();
+        Grandfather g=new Grandfather();
+        son s=new son();
+        g.gen1();
+        f.gen2();
+        s.gen3();
+    }
+}
+
+OUTPUT:
+silver
+gold
+diamonds
+
+
+3.HEIRARCHIAL INHERITANCE
+class father{
+    void gen1(){
+        System.out.println("silver");
+    }
+}
+class son extends father {
+    void gen2(){
+        System.out.println("gold");
+    }
+}
+class daughter extends father{
+    void gen2(){
+        System.out.print("platinum");
+    }
+}
+class Main{
+    public static void main(String[] srgs){
+        father f=new father();
+        son n=new son ();
+        daughter d=new daughter();
+        f.gen1();
+        n.gen2();
+        d.gen2();
+    }
+}
+
+OUTPUT:
+silver
+gold
+platinum
+
+
+4.HYBRID INHERITANCE
+class grandfather{
+    void gen1(){
+        System.out.println("silver");
+    }
+}
+class father extends grandfather {
+    void gen2(){
+        System.out.println("gold");
+    }
+}
+class son extends father{
+    void gen3(){
+        System.out.println("platinum");
+    }
+}
+class daughter extends father{
+    void gen3(){
+        System.out.println("emarald");
+    }
+}
+class Main{
+    public static void main(String[] srgs){
+        grandfather g=new grandfather();
+        father f=new father();
+        son s=new son ();
+        daughter d=new daughter();
+        f.gen1();
+        f.gen2();
+        s.gen3();
+        d.gen3();
+    }
+}
+
+OUTPUT:
+silver 
+gold
+platinum
+emarald
+
+
+5.
