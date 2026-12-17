@@ -132,4 +132,182 @@ platinum
 emarald
 
 
-5.
+5.USING FINAL CLASS (ERROR)
+final class grandfather{
+    void gen1(){
+        System.out.println("silver");
+    }
+}
+class father extends grandfather {
+    void gen2(){
+        System.out.println("gold");
+    }
+}
+class son extends father{
+    void gen3(){
+        System.out.println("platinum");
+    }
+}
+class daughter extends father{
+    void gen3(){
+        System.out.println("emarald");
+    }
+}
+class Main{
+    public static void main(String[] srgs){
+        grandfather g=new grandfather();
+        father f=new father();
+        son s=new son ();
+        daughter d=new daughter();
+        f.gen1();
+        f.gen2();
+        s.gen3();
+        d.gen3();
+    }
+}
+
+OUTPUT:
+Main.java:6: error: cannot inherit from final grandfather
+class father extends grandfather {
+                     ^
+1 error
+
+
+6.USING FINAL METHOD (method cannot be overridden by child class)
+class grandfather{
+    final void gen1(){
+        System.out.println("silver");
+    }
+}
+class father extends grandfather {
+    void gen1(){
+        System.out.println("gold");
+    }
+}
+class Main{
+    public static void main(String[] srgs){
+        grandfather g=new grandfather();
+        father f=new father();
+        f.gen1();
+        f.gen1();
+    }
+}
+
+OUTPUT:
+Main.java:7: error: gen1() in father cannot override gen1() in grandfather
+    void gen1(){
+         ^
+  overridden method is final
+1 error
+
+
+7.USING FINAL VARIABLE(cannot change value of variable)
+class Main{
+    public static void main(String[] srgs){
+       final int a=10;
+       a+=10;
+       System.out.println(a);
+    }
+}
+
+OUTPUT:
+Main.java:4: error: cannot assign a value to final variable a
+       a+=10;
+       ^
+1 error
+
+
+8.BIG QUESTION
+class BankAccount
+{
+    private String accountHolder;
+    private double balance;
+    BankAccount(String name,double balance)
+    {
+        this.accountHolder=name;
+        if(balance>=0)
+        this.balance=balance;
+    }
+    public String getAccountHolder()
+    {
+        return accountHolder;
+    }
+    public double getBalance()
+    {
+        return balance;
+    }
+    public void deposit (double amount)
+    {
+        if(amount>0)
+        {
+            balance=balance+amount;
+            System.out.println("Amount deposited");
+        }
+        else 
+        System.out.println("Invalid deposit amount");
+    }
+    public void withdraw(double amount )
+    {
+        if(amount>0 && amount <=balance)
+        {
+            balance =balance -amount;
+            System.out.println("Withdraw successful");
+        }
+        else 
+        System.out.print("insufficient balance or Invalid amount");
+    }
+}
+class Main 
+{
+    public static void main (String[] args) {
+        BankAccount obj=new BankAccount("xyz",5000);
+        System.out.println(obj.getAccountHolder());
+        System.out.println(obj.getBalance());
+        obj.deposit(2000);
+        System.out.println("Balance after deposit"+obj.getBalance());
+        obj.withdraw(1500);
+        System.out.println("Balance after withdraw "+obj.getBalance());
+    }
+}
+
+OUTPUT:
+xyz
+5000.0
+Amount deposited
+Balance after deposit7000.0
+Withdraw successful
+Balance after withdraw 5500.0
+
+
+9.SUPER KEYWORD
+class A{
+    int a = 10;
+    
+    A(){
+        System.out.println("Parent Constructor");
+    }
+    
+    void display(){
+        System.out.println("Parent Display");
+    }
+}
+class B extends A{
+    int a =15;
+    B(){
+        super();
+        System.out.println("Child Constructor");
+    }
+    void display(){
+        super.display();
+        System.out.println("Child Display");
+        System.out.println("Child variable: "+a);
+        System.out.println("Parent variable: "+super.a);
+    }
+    
+}
+class Main{
+    public static void main (String[] args) {
+        B obj = new B();
+        obj.display();
+    }
+}
