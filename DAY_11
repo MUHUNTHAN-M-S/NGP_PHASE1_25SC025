@@ -1,1 +1,56 @@
+1.METHOD OVERLOADING TYPE 1 (DIFFERENT NUMBER OF PARAMETERS)
+import java.util.*;
+class Main{
+    void add (int a,int b){
+        System.out.println("sum: "+(a+b));
+    }
+    void add (int a,int b,int c){
+        System.out.println("sum: "+(a+b+c));
+    }
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    int a=sc.nextInt();
+	    int b=sc.nextInt();
+	    int c=sc.nextInt();
+	    Main obj=new Main();
+	    obj.add(a,b);
+	    obj.add(a,b,c);
+	}
+}
 
+OUTPUT:
+10
+20
+50
+sum: 30
+sum: 80
+
+
+2.METHOD OVERLOADING TYPE 2 (DIFFERENT TYPES OF PARAMETERS)
+import java.util.*;
+class Main{
+    void add (int a,int b){
+        System.out.println("sum: "+(a+b));
+    }
+    void add (double c,double d){
+        System.out.println("sum: "+(c+d));
+    }
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    int a=sc.nextInt();
+	    int b=sc.nextInt();
+	    double c=sc.nextDouble();
+	    double d=sc.nextDouble();
+	    Main obj=new Main();
+	    obj.add(a,b);
+	    obj.add(c,d);
+	}
+}
+
+OUTPUT:
+10
+20
+30
+40
+sum: 30
+sum: 70.0
