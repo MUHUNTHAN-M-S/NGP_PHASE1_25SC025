@@ -1,1 +1,221 @@
+ARRAY LIST
 
+1.CTREATING ARRAYLIST METHOD 1
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    ArrayList obj=new ArrayList();
+	    obj.add(10);
+	    obj.add(20);
+	    obj.add(3.5);
+	    obj.add('a');
+	    obj.add("hi");
+		System.out.println(obj);
+	}
+}
+
+OUTPUT:
+[10,20,3.5,a,hi]
+
+
+2.CREATING ARRAYLIST METOHD 2
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    ArrayList<Number> obj=new ArrayList<Number>();
+	    obj.add(10);
+	    obj.add(20);
+	    obj.add(3.5);
+		System.out.println(obj);
+	}
+}
+
+OUTPUT:
+[10,20,3.5]
+
+
+3.GENERIC DATATYPE
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        ArrayList<Number> obj = new ArrayList<Number>();
+        int i,n;
+        n = sc.nextInt();
+        for (i = 0; i<n; i++){
+            obj.add(sc.nextInt());
+        }
+        System.out.print(obj);
+    }
+}
+
+OUTPUT:
+4 
+10 20 30 40 
+[10, 20, 30, 40]
+
+
+4. INSERT AT POSITION
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        ArrayList<Number> obj = new ArrayList<Number>();
+        int i,n;
+        n = sc.nextInt();
+        for (i = 0; i<n; i++){
+            obj.add(sc.nextInt());
+        }
+        System.out.println(obj);
+        obj.add(1,80);
+        System.out.println(obj);
+        System.out.println(obj.get(2));
+    }
+}
+
+OUTPUT:
+4
+12 25 78 45
+[12, 25, 78, 45]
+[12, 80, 25, 78, 45]
+25
+
+
+5.INSERT , REMOVE , REPLACE ELEMENTS
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc = new Scanner(System.in);
+		ArrayList<Number> obj = new ArrayList<Number>();
+		int i,n;
+		n = sc.nextInt();
+		for (i = 0; i<n; i++) {
+			obj.add(sc.nextInt());
+		}
+		System.out.println(obj);
+		obj.add(1,80);
+		System.out.println(obj);
+		System.out.println(obj.get(2));
+		obj.set(1,100);
+		System.out.println(obj);
+		obj.remove(2);
+		System.out.println(obj);
+	}
+}
+
+OUTPUT:
+4
+25 36 14 85
+[25, 36, 14, 85]
+[25, 80, 36, 14, 85]
+36
+[25, 100, 36, 14, 85]
+[25, 100, 14, 85]
+
+
+6.REMOVE USING VALUES AND SIZE
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc = new Scanner(System.in);
+		ArrayList<Number> obj = new ArrayList<Number>();
+		int i,n;
+		n = sc.nextInt();
+		for (i = 0; i<n; i++) {
+			obj.add(sc.nextInt());
+		}
+		obj.remove(Integer.valueOf(10));
+		System.out.println(obj);
+		System.out.println(obj.size());
+	}
+}
+
+OUTPUT:
+4
+10 25 42 11
+[25, 42, 11]
+3
+
+
+7. CHECK WHETEHER A VALUE IS PRESENT IN ARRAYLIST (contains() method)
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        ArrayList<Number> obj = new ArrayList<Number>();
+        int i,n;
+        n = sc.nextInt();
+        for (i = 0; i<n; i++){
+            obj.add(sc.nextInt());
+        }
+        System.out.println(obj);
+       
+        System.out.println(obj.contains(50));
+
+    }
+}
+
+OUTPUT:
+4
+12 25 48 68
+[12, 25, 48, 68]
+false
+
+8. REMOVING ALL ELEMENTS AND CHECKING WHETHER LIST IS EMPTY (clear() & isEmpty())
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        ArrayList<Number> obj = new ArrayList<Number>();
+        int i,n;
+        n = sc.nextInt();
+        for (i = 0; i<n; i++){
+            obj.add(sc.nextInt());
+        }
+        System.out.println(obj);
+        obj.clear();        
+        System.out.println(obj);
+        System.out.println(obj.isEmpty());
+
+    }
+}
+
+OUTPUT:
+4
+15 24 35 26
+[15, 24, 35, 26]
+[]
+true
+
+
+9.DISPLAYING FIRST AND LAST INDEX OF ARRAY (indexOf() & lastIndexOf())
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        ArrayList<Number> obj = new ArrayList<Number>();
+        int i,n;
+        n = sc.nextInt();
+        for (i = 0; i<n; i++){
+            obj.add(sc.nextInt());
+        }
+        System.out.println(obj);
+        System.out.println(obj.indexOf(20));
+        System.out.println(obj.lastIndexOf(20));
+
+    }
+}
+
+OUTPUT:
+5
+10 20 25 23 20
+[10, 20, 25, 23, 20]
+1
+4
+
+
+10.
