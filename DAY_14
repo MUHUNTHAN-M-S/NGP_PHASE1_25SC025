@@ -79,3 +79,44 @@ class Main{
 OUTPUT:
 15973264
 45360
+
+
+5.POWER OF DIGITS
+import java.util.*;
+class Main{
+    static int count(int x,int n){
+        if(n==0)
+        return 1;
+        return x*power(x,n-1);
+    }
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int b=sc.nextInt();
+        int p=sc.nextInt();
+        System.out.println(power(b,p));
+    }
+}
+
+OUTPUT:
+5 3
+125
+
+
+6.COUNT NUMBER OF DIGITS
+import java.util.*;
+class Main{
+    static int count(int n,int c){
+        if(n==0)
+        return c;
+        return count((n/10),(c+1));
+    }
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        System.out.println(count(n,0));
+    }
+}
+
+OUTPUT:
+123
+3
