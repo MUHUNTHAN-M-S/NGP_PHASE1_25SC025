@@ -2,7 +2,7 @@ ARRAY LIST
 
 1.CTREATING ARRAYLIST METHOD 1
 import java.util.*;
-public class Main
+public class Main 
 {
 	public static void main(String[] args) {
 	    ArrayList obj=new ArrayList();
