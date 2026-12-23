@@ -710,3 +710,38 @@ System.out.println(q);
     
 }
 
+Today task
+1. PriorityQueue Methods in Java
+1. add() – Adds an element to the priority queue.
+2. offer() – Inserts an element into the priority queue.
+3. peek() – Returns the highest-priority element without removing it.
+4. poll() – Returns and removes the highest-priority element.
+5. remove() – Removes an element from the priority queue.
+6. element() – Returns the highest-priority element.
+7. contains() – Checks whether an element exists.
+8. size() – Returns the number of elements.
+9. isEmpty() – Checks whether the queue is empty.
+10. clear() – Removes all elements.
+11. comparator() – Returns the comparator used to order elements.
+12. toArray() – Converts the queue into an array.
+2. Deque (Double Ended Queue) Methods in Java
+1. addFirst() – Adds an element at the beginning.
+2. addLast() – Adds an element at the end.
+3. offerFirst() – Inserts an element at the beginning.
+4. offerLast() – Inserts an element at the end.
+5. removeFirst() – Removes the first element.
+6. removeLast() – Removes the last element.
+7. pollFirst() – Retrieves and removes the first element.
+8. pollLast() – Retrieves and removes the last element.
+9. getFirst() – Returns the first element.
+10. getLast() – Returns the last element.
+11. peekFirst() – Returns the first element without removing it.
+12. peekLast() – Returns the last element without removing it.
+13. push() – Adds an element at the beginning.
+14. pop() – Removes the first element.
+15. removeFirstOccurrence() – Removes the first occurrence of an element.
+16. removeLastOccurrence() – Removes the last occurrence of an element.
+17. contains() – Checks whether an element exists.
+18. size() – Returns the number of elements.
+19. isEmpty() – Checks whether the deque is empty.
+20. clear() – Removes all elements.
