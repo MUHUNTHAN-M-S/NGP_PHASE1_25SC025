@@ -1,1 +1,42 @@
+1.RECURSION
+import java.util.*;
+public class Main
+{
+    static void display(int n){
+        if(n>0){
+            System.out.print(n+" ");
+            display(n-1);
+        }
+    }
+    public static void main(String[] args){
+        int n=3;
+        display(n);
+    }
+}
 
+OUTPUT:
+3 2 1
+
+
+2.SUM OF
+import java.util.*;
+class Main{
+    static int sum(int n){
+        if (n>0){
+            return n+(sum(n-1));
+        }
+        return n;
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n=sc.nextInt();
+        System.out.println(sum(n));
+    }
+}
+
+OUTPUT:
+55
+15
+
+
+3
