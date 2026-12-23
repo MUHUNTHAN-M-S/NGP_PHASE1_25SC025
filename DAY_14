@@ -18,7 +18,7 @@ OUTPUT:
 3 2 1
 
 
-2.SUM OF
+2.SUM OF NATURAL NUMBERS
 import java.util.*;
 class Main{
     static int sum(int n){
@@ -39,7 +39,7 @@ OUTPUT:
 15
 
 
-3.FIBONACCI SERIES
+3.FIBONACCI SERIES n'th TERM
 import java.util.*;
 class Main{
     static int fib(int n){
@@ -60,4 +60,22 @@ OUTPUT:
 13
 
 
-4.
+4.PRODUCT OF DIGITS
+import java.util.*;
+class Main{
+    static int p(int n){
+        if(n==0){
+            return 1;
+        }
+        return(n%10)*p(n/10);
+    }
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        System.out.println(p(n));
+    }
+}
+
+OUTPUT:
+15973264
+45360
