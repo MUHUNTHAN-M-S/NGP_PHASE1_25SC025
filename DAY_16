@@ -1,6 +1,6 @@
 SINGLY LINKED LIST:
 
-1.LINKED LIST (DISPLAY)
+1.LINKED LIST (DISPLAY) 
 import java.util.*;
 class Node{
     int data;
