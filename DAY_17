@@ -1,1 +1,226 @@
+DOUBLY CIRCULAR LINKED LIST
+
+1.PRINT ELEMENTS
+import java.util.*;
+class Node{
+    int data;
+    Node next,prev;
+    Node(int d){
+        this.data=d;
+        this.next=null;
+        this.prev=null;
+    }
+}
+class Main{
+    Node head,tail;
+    void insert(int d){
+        Node n = new Node(d);
+        if(head == null){
+            head = n;
+            tail = n;
+            head.prev = n;
+            head.next = n;
+        }
+        else{
+            tail.next = n;
+            n.prev = tail;
+            n.next = head;
+            head.prev = n;
+            tail = n;
+        }
+    }
+    void display(){
+        if(head ==null){
+            System.out.println("Empty");
+        }
+        else{
+            Node tail = head;
+            do{
+                System.out.print(tail.data+" ");
+                tail = tail.next;
+            }
+            while(tail!=head);
+        }
+    }
+
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int d = sc.nextInt();
+	    Main m = new Main();
+	    while(d!=-1){
+	        m.insert(d);
+	        d= sc.nextInt();
+	    }
+	    m.display();
+	}
+}
+
+OUTPUT:
+1
+5
+1 2 3 4 5
+1 2 3 4 -1
+1 5 1 2 3 4 5 1 2 3 4 
+
+
+2.INSERT AT FIRST
+import java.util.*;
+class Node{
+    int data;
+    Node next;
+    Node(int d){
+        this.data=d;
+        this.next=null;
+    }
+}
+class Main{
+    Node head,tail;
+    void insert(int d){
+        Node n=new Node(d);
+        if(head==null){
+            head=n;
+            tail=n;
+        }
+        else{
+            tail.next=n;
+            tail=n;
+        }
+    }
+    void iap(int data,int pos){
+            Node n=new Node(data);
+            if(head==null){
+               head=n;
+               tail=n;
+               return;
+            }
+            if(pos==1){
+                n.next=head;
+                head=n;
+                return;
+            }
+        }
+
+    void display(){
+        if(head==null){
+            System.out.println("linked list is empty");
+            return;
+        }
+        else{
+            tail=head;
+            while(tail!=null){
+                System.out.print(tail.data+" ");
+                tail=tail.next;
+            }
+        }
+    }
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int d=sc.nextInt();
+        Main m=new Main();
+        while(d!=-1){
+            m.insert(d);
+            d=sc.nextInt();
+        }
+        m.display();
+        System.out.print("\nenter pos and data: ");
+        int pos=sc.nextInt();
+        d=sc.nextInt();
+        m.iap(d,pos);
+        m.display();
+    }
+}
+
+OUTPUT:
+1 2 3 4 5 -1
+1 2 3 4 5 
+enter pos and data: 1 7
+7 1 2 3 4 5 
+
+
+2.INSERT AT POSITION 
+import java.util.*;
+class Node{
+    int data;
+    Node next;
+    Node(int data){
+        this.data = data;
+        next = null;
+    }
+}
+class Main{
+    Node head,tail;
+    void insert(int data){
+        Node n = new Node(data);
+        if (head == null){
+            head = n;
+            tail = n;
+            return;
+        }
+        tail.next = n;
+        tail = n;
+    }
+    void iap(int data,int pos){
+        Node n = new Node(data);
+        if (head == null){
+            head = n;
+            tail = n;
+            return;
+        }
+        if (pos == 1){
+            n.next = head;
+            head = n;
+            return;
+        }
+        Node temp = head;
+        int i = 1;
+        while (temp!=null && i<pos-1){
+            if (temp == null){
+                System.out.println("Positon invalid");
+                return;
+            }
+            temp = temp.next;
+            i++;
+        }
+        if (temp == null){
+            System.out.println("Position invalid");
+            return;
+        }
+        n.next = temp.next;
+        temp.next = n;
+        
+    }
+    void display(){
+        if (head == null){
+            System.out.println("Linked list is empty. ");
+            return;
+        }
+        Node temp = head;
+        while(temp!=null){
+            System.out.print( temp.data+" ");
+            temp = temp.next;
+        }
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int d = sc.nextInt();
+        Main m = new Main();
+        while (d!=-1){
+            m.insert(d);
+            d= sc.nextInt();
+        }
+        m.display();
+        System.out.print("\nEnter postion and data to insert: ");
+        int pos = sc.nextInt();
+        d = sc.nextInt();
+        
+        m.iap(d,pos);
+        m.display();
+    }
+}
+
+OUTPUT:
+1 2 4 5 7 -1
+1 2 4 5 7 
+Enter postion and data to insert: 2 5
+1 5 2 4 5 7 
 
