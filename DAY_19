@@ -173,4 +173,41 @@ hello
 olleh
 
 
-3.
+3.REVERSING ELEMENTS 
+import java.util.*;
+class  Main{
+    static int arr[];
+    static int top =-1;
+    static void push(int ch)
+    {
+        arr[++top] = ch;
+    }
+    static int pop()
+    {
+        return arr[top--];
+    }
+    public static void main (String[] args) {
+        Scanner sc= new Scanner(System.in);
+        System.out.print("Enter size: ");
+        int s = sc.nextInt();
+        arr = new int[s];
+        System.out.print("Enter number: ");
+        int n = sc.nextInt();
+        while(n != 0){
+            int h = (int)Math.pow(10,s-1);
+            int d = n/h;
+            
+            push(d);
+            n = n%h;
+            s--;
+        }
+        while(top != -1){
+            System.out.print(pop());
+        }
+    }
+}
+
+OUTPUT:
+Enter size: 5
+Enter number: 23514
+41532
